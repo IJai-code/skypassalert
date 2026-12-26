@@ -1,6 +1,6 @@
 {
   "source": "https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=JSON",
-  "fetchedAt": "2026-12-25T22:55:16.694Z",
+  "fetchedAt": "2026-12-26T13:03:07.081Z",
   "objects": [
     {
       "key": "iss",
@@ -8,7 +8,7 @@
       "OBJECT_ID": "1998-067A",
       "EPOCH": "2026-12-25T16:51:43.133184",
       "MEAN_MOTION": 15.4999616,
-      "ECCENTRICITY": 0.0006647,
+      "ECCENTRICITY": 0.00066468,
       "INCLINATION": 51.6324,
       "RA_OF_ASC_NODE": 72.1812,
       "ARG_OF_PERICENTER": 167.1757,
@@ -18,7 +18,7 @@
       "NORAD_CAT_ID": 25544,
       "ELEMENT_SET_NO": 999,
       "REV_AT_EPOCH": 60144,
-      "BSTAR": 0.00011918,
+      "BSTAR": 0.00011918023,
       "MEAN_MOTION_DOT": 0.00006352,
       "MEAN_MOTION_DDOT": 0
     },
@@ -26,20 +26,20 @@
       "key": "tiangong",
       "OBJECT_NAME": "CSS (TIANHE)",
       "OBJECT_ID": "2021-035A",
-      "EPOCH": "2026-12-25T03:41:36.029472",
-      "MEAN_MOTION": 15.59440846,
-      "ECCENTRICITY": 0.00055518,
-      "INCLINATION": 41.4684,
-      "RA_OF_ASC_NODE": 241.4549,
-      "ARG_OF_PERICENTER": 129.722,
-      "MEAN_ANOMALY": 230.4108,
+      "EPOCH": "2026-12-25T17:31:34.987584",
+      "MEAN_MOTION": 15.59449993,
+      "ECCENTRICITY": 0.00056118,
+      "INCLINATION": 41.4681,
+      "RA_OF_ASC_NODE": 237.9542,
+      "ARG_OF_PERICENTER": 134.9924,
+      "MEAN_ANOMALY": 225.137,
       "EPHEMERIS_TYPE": 0,
       "CLASSIFICATION_TYPE": "U",
       "NORAD_CAT_ID": 48274,
       "ELEMENT_SET_NO": 999,
-      "REV_AT_EPOCH": 32299,
-      "BSTAR": 0.00016256648,
-      "MEAN_MOTION_DOT": 0.00012928,
+      "REV_AT_EPOCH": 32308,
+      "BSTAR": 0.00012570584,
+      "MEAN_MOTION_DOT": 0.0000992,
       "MEAN_MOTION_DDOT": 0
     }
   ]
